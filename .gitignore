@@ -1,0 +1,11 @@
+# Ignorar arquivos de dados sensiveis e originais
+*.xlsx
+*.xls
+*.csv
+*.txt
+
+# Ignorar o arquivo .pbix se contiver dados sensiveis (recomendado usar .pbit)
+*.pbix
+
+# (Opcional) Permitir template do Power BI que nao contem os dados
+!*.pbit
